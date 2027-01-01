@@ -112,4 +112,4 @@ Developed using Python, Computer Vision and Machine Learning.
 
 ## Application Interface
 
-![SignSpeak Pro Interface](SignSpeak-Pro-Interface.webp)
+![SignSpeak Pro Interface](SignSpeak-Pro-Interface.webp.png)
